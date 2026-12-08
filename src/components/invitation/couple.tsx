@@ -39,7 +39,7 @@ export function Couple() {
                 src={wedding.groom.photo}
                 alt={`Portrait of ${wedding.groom.fullName}`}
                 loading="lazy"
-                className="arch relative aspect-[3/4] w-full object-cover shadow-soft ring-1 ring-gold/40"
+                className="arch relative aspect-[2/3] w-full object-cover object-top shadow-soft ring-1 ring-gold/40"
               />
             </motion.div>
 
@@ -63,10 +63,10 @@ export function Couple() {
                 </span>
               </div>
 
-              {/* Lineage */}
-              <div className="mx-auto mt-4 max-w-sm rounded-2xl border border-gold/20 bg-card/60 p-3.5 backdrop-blur-sm text-xs leading-relaxed text-muted-foreground">
-                <p className="font-medium text-foreground/85">{wedding.groom.line}</p>
-                <p className="mt-1 text-[0.72rem] text-muted-foreground">{wedding.groom.grandLine}</p>
+              {/* Lineage / Grandparents */}
+              <div className="mx-auto mt-4 max-w-sm rounded-2xl border border-gold/40 bg-card/85 p-3.5 backdrop-blur-sm text-xs leading-relaxed shadow-sm">
+                <p className="font-bold text-[#141e28]">{wedding.groom.line}</p>
+                <p className="mt-1.5 font-bold text-[#141e28]">{wedding.groom.grandLine}</p>
               </div>
             </div>
           </Reveal>
@@ -108,7 +108,7 @@ export function Couple() {
                 src={wedding.bride.photo}
                 alt={`Portrait of ${wedding.bride.fullName}`}
                 loading="lazy"
-                className="arch relative aspect-[3/4] w-full object-cover shadow-soft ring-1 ring-gold/40"
+                className="arch relative aspect-[2/3] w-full object-cover object-top shadow-soft ring-1 ring-gold/40"
               />
             </motion.div>
 

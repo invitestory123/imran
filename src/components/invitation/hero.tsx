@@ -36,7 +36,7 @@ export function Hero({ start = true }: { start?: boolean }) {
       {/* Couple illustration in Madinah Sharif */}
       <motion.img
         src={wedding.heroArt}
-        alt="Gooty Muhammad Imran & Mankandar Nasreen at Al-Masjid an-Nabawi, Madinah Sharif"
+        alt="Gooty Muhammad Imran & Makandar Nasreen at Al-Masjid an-Nabayi, Madinah Sharif"
         width={1024}
         height={1536}
         style={{
@@ -129,7 +129,7 @@ export function Hero({ start = true }: { start?: boolean }) {
             </div>
             <p className="mt-1 flex items-center gap-1 text-[0.72rem] text-muted-foreground truncate">
               <MapPin className="h-3 w-3 text-gold shrink-0" />
-              {wedding.nikah.venueName}, Madinah
+              {wedding.nikah.venueName}, {wedding.nikah.address}
             </p>
           </div>
 
@@ -145,7 +145,7 @@ export function Hero({ start = true }: { start?: boolean }) {
             </div>
             <p className="mt-1 flex items-center gap-1 text-[0.72rem] text-muted-foreground truncate">
               <MapPin className="h-3 w-3 text-gold shrink-0" />
-              Kishore Shubham Hall, Anantapur
+              {wedding.valima.venueName}, {wedding.valima.address}
             </p>
           </div>
         </motion.div>

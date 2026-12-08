@@ -11,15 +11,15 @@ export const wedding = {
     fullName: "Gooty Muhammad Imran",
     degree: "B.Tech – Mechanical Engineering | Graduate Marine Engineering",
     profession: "Merchant Navy Engineering Officer",
-    line: "G. s/o Late G. Fakruddin (Ex-Serviceman) & G. Zaibun Bee",
-    grandLine: "Late SK. Maharaj Hussain (Retired Police Department) & SK. Shahida Begum",
+    line: "G. s/o Late G. Fakruddin (Ex-Serviceman) & Late G. Zaibun Bee",
+    grandLine: "Late SK. Maharaj Hussain (Retired Police Department) & Late SK. Shahida Begum",
     blurb:
       "Merchant Navy Engineering Officer, dedicated to family, guided by faith and embarking on a blessed life voyage.",
     photo: "/wedding/groom.jpg",
   },
   bride: {
     name: "Nasreen",
-    fullName: "Mankandar Nasreen",
+    fullName: "Makandar Nasreen",
     degree: "B.Sc. in Fashion Designing",
     profession: "Fashion Designer",
     line: "D/o M. Nazeer Ahamed (Hindi Teacher) & P. Famida Parveen (Assistant Engineer, RWS&S Department)",
@@ -38,8 +38,8 @@ export const wedding = {
     dateISO: "2027-01-14T10:00:00+03:00",
     dateLabel: "Thursday, 14th January 2027",
     timeLabel: "Morning",
-    venueName: "Al-Masjid an-Nabawi",
-    address: "Madinah Sharif, Saudi Arabia",
+    venueName: "Al-Masjid an-Nabayi",
+    address: "Madinah Sharif",
     mapsUrl:
       "https://www.google.com/maps/search/?api=1&query=Al-Masjid+an-Nabawi,+Madinah,+Saudi+Arabia",
   },
@@ -48,21 +48,21 @@ export const wedding = {
     dateISO: "2027-01-31T13:00:00+05:30",
     dateLabel: "Sunday, 31st January 2027",
     timeLabel: "01:00 PM onwards",
-    venueName: "Kishore Shubham Convention Hall",
-    address: "Kalyandurgam Rd, Anantapur, Andhra Pradesh",
+    venueName: "Shubham Convention Hall",
+    address: "Anantapur",
     mapsUrl:
       "https://www.google.com/maps/search/?api=1&query=Kishore+Shubham+Convention+Hall,+Kalyandurgam+Rd,+Anantapur,+Andhra+Pradesh",
     preview: "/wedding/map.jpg",
   },
 
   // Primary event reference for countdown and default calendar
-  dateISO: "2027-01-31T13:00:00+05:30",
+  dateISO: "2027-01-14T10:00:00+03:00",
   endISO: "2027-01-31T18:00:00+05:30",
-  dateLabel: "Sunday, 31 January 2027",
+  dateLabel: "Thursday, 14 January 2027",
   timeLabel: "Valima: 01:00 PM onwards",
   venue: {
-    name: "Kishore Shubham Convention Hall",
-    address: "Kalyandurgam Rd, Anantapur, Andhra Pradesh",
+    name: "Shubham Convention Hall",
+    address: "Anantapur",
     mapsUrl:
       "https://www.google.com/maps/search/?api=1&query=Kishore+Shubham+Convention+Hall,+Kalyandurgam+Rd,+Anantapur,+Andhra+Pradesh",
     preview: "/wedding/map.jpg",
@@ -70,10 +70,10 @@ export const wedding = {
 
   meta: {
     siteUrl: "https://invitestory123.github.io/imran",
-    title: "Gooty Muhammad Imran & Mankandar Nasreen — Wedding Invitation",
+    title: "Gooty Muhammad Imran & Makandar Nasreen — Wedding Invitation",
     description:
-      "Mr. G. Mahaboob Basha & Mrs. G. Shabana Begum cordially request your gracious presence at the Nikah of Gooty Muhammad Imran with Mankandar Nasreen at Al-Masjid an-Nabawi, Madinah & Valima at Kishore Shubham Convention Hall, Anantapur.",
-    ogTitle: "Gooty Muhammad Imran & Mankandar Nasreen — Wedding Invitation",
+      "Mr. G. Mahaboob Basha & Mrs. G. Shabana Begum cordially request your gracious presence at the Nikah of Gooty Muhammad Imran with Makandar Nasreen at Al-Masjid an-Nabayi, Madinah Sharif & Valima at Shubham Convention Hall, Anantapur.",
+    ogTitle: "Gooty Muhammad Imran & Makandar Nasreen — Wedding Invitation",
     ogDescription:
       "With the blessings of Allah, we cordially invite you to celebrate the Nikah (14 Jan, Madinah Sharif) & Valima (31 Jan, Anantapur) of Imran & Nasreen.",
     ogImage: "/wedding/og-image.png",

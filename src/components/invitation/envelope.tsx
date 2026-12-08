@@ -73,7 +73,7 @@ export function EnvelopeIntro({ open, onOpen }: { open: boolean; onOpen: () => v
             {/* Background cover image */}
             <motion.img
               src={wedding.introCover}
-              alt="Gooty Muhammad Imran & Mankandar Nasreen Wedding Invitation Cover"
+              alt="Gooty Muhammad Imran & Makandar Nasreen Wedding Invitation Cover"
               className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center filter brightness-[0.88] contrast-[1.05] transition-transform duration-1000 ease-out group-hover:scale-[1.02]"
               initial={reduce ? {} : { scale: 1.06 }}
               animate={{ scale: 1 }}
@@ -149,10 +149,6 @@ export function EnvelopeIntro({ open, onOpen }: { open: boolean; onOpen: () => v
                 </span>
                 <span className="h-px w-12 bg-gradient-to-l from-transparent via-gold/80 to-transparent" />
               </div>
-
-              <p className="mt-2 text-xs text-white/80 drop-shadow line-clamp-2">
-                {wedding.parentsInvite}
-              </p>
             </motion.div>
 
             {/* Middle Spacer */}
@@ -172,9 +168,6 @@ export function EnvelopeIntro({ open, onOpen }: { open: boolean; onOpen: () => v
 
               <p className="mt-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.3em] text-gold drop-shadow-[0_2px_10px_rgba(0,0,0,0.9)]">
                 Nikah &amp; Valima Ceremonies
-              </p>
-              <p className="mt-1 text-[0.72rem] tracking-wider text-white/80">
-                14th January 2027 (Madinah) · 31st January 2027 (Anantapur)
               </p>
 
               {/* Glowing Interactive Button */}

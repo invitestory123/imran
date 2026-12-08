@@ -38,9 +38,6 @@ export function Footer() {
             {wedding.groom.name} <span className="italic text-gold">&amp;</span>{" "}
             {wedding.bride.name}
           </h2>
-          <p className="mt-3 text-[0.7rem] uppercase tracking-[0.35em] text-muted-foreground font-medium">
-            14th Jan 2027 · Madinah Sharif &nbsp;|&nbsp; 31st Jan 2027 · Anantapur
-          </p>
         </Reveal>
 
         <Reveal delay={0.2}>

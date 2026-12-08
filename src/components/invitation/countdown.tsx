@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { Reveal, Arabesque, Corners, SectionHeading } from "./atmosphere";
 import { wedding } from "@/lib/wedding";
 
-const target = new Date(wedding.valima.dateISO).getTime();
+const target = new Date(wedding.nikah.dateISO).getTime();
 
 function diff() {
   const ms = Math.max(0, target - Date.now());
