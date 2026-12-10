@@ -6,7 +6,6 @@ import { useState } from "react";
 import { Hero } from "@/components/invitation/hero";
 import { Couple } from "@/components/invitation/couple";
 import { Countdown } from "@/components/invitation/countdown";
-import { Gallery } from "@/components/invitation/gallery";
 import { EventDetails } from "@/components/invitation/event-details";
 import { Footer } from "@/components/invitation/footer";
 import { EnvelopeIntro } from "@/components/invitation/envelope";
@@ -56,7 +55,6 @@ function Invitation() {
         <Hero start={opened} />
         <Couple />
         <Countdown />
-        <Gallery />
         <EventDetails />
         <Footer />
       </main>

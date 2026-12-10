@@ -36,7 +36,7 @@ export function Hero({ start = true }: { start?: boolean }) {
       {/* Couple illustration in Madinah Sharif */}
       <motion.img
         src={wedding.heroArt}
-        alt="Gooty Muhammad Imran & Makandar Nasreen at Al-Masjid an-Nabayi, Madinah Sharif"
+        alt="Gooty Muhammad Imran & Makandar Nasreen at Al-Masjid an-Nabawi, Madinah Sharif"
         width={1024}
         height={1536}
         style={{

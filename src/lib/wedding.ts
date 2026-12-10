@@ -12,7 +12,7 @@ export const wedding = {
     degree: "B.Tech – Mechanical Engineering | Graduate Marine Engineering",
     profession: "Merchant Navy Engineering Officer",
     line: "G. s/o Late G. Fakruddin (Ex-Serviceman) & Late G. Zaibun Bee",
-    grandLine: "Late SK. Maharaj Hussain (Retired Police Department) & Late SK. Shahida Begum",
+    grandLine: "Late SK. Meharaj Hussain (Retired Police Department) & Late SK. Shahida Begum",
     blurb:
       "Merchant Navy Engineering Officer, dedicated to family, guided by faith and embarking on a blessed life voyage.",
     photo: "/wedding/groom.jpg",
@@ -38,7 +38,7 @@ export const wedding = {
     dateISO: "2027-01-14T10:00:00+03:00",
     dateLabel: "Thursday, 14th January 2027",
     timeLabel: "Morning",
-    venueName: "Al-Masjid an-Nabayi",
+    venueName: "Al-Masjid an-Nabawi",
     address: "Madinah Sharif",
     mapsUrl:
       "https://www.google.com/maps/search/?api=1&query=Al-Masjid+an-Nabawi,+Madinah,+Saudi+Arabia",
@@ -72,7 +72,7 @@ export const wedding = {
     siteUrl: "https://invitestory123.github.io/imran",
     title: "Gooty Muhammad Imran & Makandar Nasreen — Wedding Invitation",
     description:
-      "Mr. G. Mahaboob Basha & Mrs. G. Shabana Begum cordially request your gracious presence at the Nikah of Gooty Muhammad Imran with Makandar Nasreen at Al-Masjid an-Nabayi, Madinah Sharif & Valima at Shubham Convention Hall, Anantapur.",
+      "Mr. G. Mahaboob Basha & Mrs. G. Shabana Begum cordially request your gracious presence at the Nikah of Gooty Muhammad Imran with Makandar Nasreen at Al-Masjid an-Nabawi, Madinah Sharif & Valima at Shubham Convention Hall, Anantapur.",
     ogTitle: "Gooty Muhammad Imran & Makandar Nasreen — Wedding Invitation",
     ogDescription:
       "With the blessings of Allah, we cordially invite you to celebrate the Nikah (14 Jan, Madinah Sharif) & Valima (31 Jan, Anantapur) of Imran & Nasreen.",
